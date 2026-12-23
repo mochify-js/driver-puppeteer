@@ -1,5 +1,7 @@
 # Changes
 
+Release notes for newer versions are in [GitHub Releases](https://github.com/mochify-js/driver-puppeteer/releases).
+
 ## 2.0.0
 
 - [`e524c3d`](https://github.com/mochify-js/driver-puppeteer/commit/e524c3dae648fb9a5416cec47a7ddb34d424cf06)

@@ -1,8 +1,12 @@
 {
   "name": "@mochify/driver-puppeteer",
-  "version": "2.0.0",
+  "version": "0.0.0-development",
   "description": "Puppeteer driver for Mochify",
   "homepage": "https://github.com/mochify-js/driver-puppeteer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mochify-js/driver-puppeteer.git"
+  },
   "main": "index.js",
   "scripts": {
     "lint": "eslint .",
@@ -15,9 +19,6 @@
     "clean": "rimraf --glob '!(node_modules)/**/*.d.ts' '*.d.ts' coverage",
     "prepack": "npm run clean && npm run build",
     "postpack": "npm run clean",
-    "preversion": "npm run lint && npm run prettier:check && tsc && npm run coverage:check",
-    "version": "changes --commits --footer",
-    "postversion": "git push --follow-tags && npm publish",
     "prettier:check": "prettier --check '**/*.{js,json,md}'",
     "prettier:write": "prettier --write '**/*.{js,json,md}'",
     "prepare": "husky"
@@ -42,13 +43,12 @@
     "puppeteer": "^26.3.0"
   },
   "peerDependencies": {
-    "@mochify/mochify": "^2.0.0"
+    "@mochify/mochify": ">=2.0.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@sinonjs/referee-sinon": "^12.0.1",
-    "@studio/changes": "^3.0.0",
     "@studio/eslint-config": "^9.0.1",
     "@studio/related-tests": "^0.2.0",
     "@types/node": "^26.6.12",
